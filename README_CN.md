@@ -1,7 +1,7 @@
 <div align="center">
 
-<a href="README.md"><img src="https://img.shields.io/badge/EN-English-2ea043?style=for-the-badge" alt="English" /></a>
-<img src="https://img.shields.io/badge/中文-Chinese-e74c3c?style=for-the-badge" alt="中文" />
+<a href="https://github.com/ms-seven/trial-dashboard-demo/blob/main/README.md"><img src="https://img.shields.io/badge/EN-English-2ea043?style=for-the-badge" alt="English" /></a>
+<a href="https://github.com/ms-seven/trial-dashboard-demo/blob/main/README_CN.md"><img src="https://img.shields.io/badge/中文-Chinese-e74c3c?style=for-the-badge" alt="中文" /></a>
 
 # 临床试验运营看板
 
